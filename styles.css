@@ -1,0 +1,488 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    background-image: url('p2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #2d3748;
+}
+.payment-success {
+    text-align: center;
+    padding: 20px;
+}
+
+.success-image {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+.payment-success h2 {
+    color: green;
+    font-size: 24px;
+}
+
+.payment-success p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+.nav {
+    background: rgba(85, 60, 154, 0.9);
+    padding: 1rem 2rem;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nav-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Login Page */
+.login-container {
+    max-width: 400px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(107, 70, 193, 0.15);
+    backdrop-filter: blur(4px);
+}
+
+.login-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #553c9a;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #4a5568;
+    font-weight: 500;
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e9d8fd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #805ad5;
+    box-shadow: 0 0 0 3px rgba(128, 90, 213, 0.2);
+}
+
+.btn {
+    width: 100%;
+    padding: 0.75rem;
+    background: linear-gradient(135deg, #6b46c1 0%, #805ad5 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn:hover,
+.btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(107, 70, 193, 0.3);
+}
+
+.error-message {
+    color: #e53e3e;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    display: none;
+}
+
+/* Home Page */
+.hotels-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.hotels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.hotel-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(107, 70, 193, 0.15);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(4px);
+}
+
+.hotel-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 48px rgba(107, 70, 193, 0.2);
+}
+
+.hotel-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.hotel-card:hover .hotel-image {
+    transform: scale(1.05);
+}
+
+.hotel-content {
+    padding: 1.5rem;
+}
+
+.hotel-title {
+    font-size: 1.5rem;
+    color: #553c9a;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.hotel-price {
+    color: #38a169;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.hotel-description {
+    color: #4a5568;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+/* Booking Page */
+.booking-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(107, 70, 193, 0.15);
+    backdrop-filter: blur(4px);
+}
+
+.booking-header {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.booking-image {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.booking-details {
+    flex: 1;
+}
+
+.booking-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+select.form-input {
+    background-color: white;
+    cursor: pointer;
+}
+
+.back-btn {
+    margin-bottom: 1.5rem;
+    background: #4a5568;
+}
+
+.back-btn:hover,
+.back-btn:focus {
+    background: #2d3748;
+}
+
+/* Payment Page */
+.payment-container {
+    max-width: 400px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(107, 70, 193, 0.15);
+    backdrop-filter: blur(4px);
+}
+
+.payment-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #553c9a;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-left-color: #805ad5;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Footer */
+.footer {
+    background: rgba(85, 60, 154, 0.9);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    backdrop-filter: blur(4px);
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.footer a:hover {
+    color: #e9d8fd;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .booking-header {
+        flex-direction: column;
+    }
+
+    .booking-image {
+        width: 100%;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+    }
+
+    .hotels-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Feedback Container */
+.feedback-container {
+    max-width: 600px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(107, 70, 193, 0.15);
+    backdrop-filter: blur(4px);
+}
+
+.feedback-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #553c9a;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Feedback Form */
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.feedback-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.feedback-form .form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #4a5568;
+    font-weight: 500;
+}
+
+.feedback-form .form-input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e9d8fd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.feedback-form .form-input:focus {
+    outline: none;
+    border-color: #805ad5;
+    box-shadow: 0 0 0 3px rgba(128, 90, 213, 0.2);
+}
+
+.feedback-form textarea.form-input {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.feedback-form select.form-input {
+    background-color: white;
+    cursor: pointer;
+}
+
+/* Feedback Error Message */
+.feedback-error {
+    color: #e53e3e;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    display: none;
+}
+
+/* Feedback Submit Button */
+.feedback-form .btn {
+    width: 100%;
+    padding: 0.75rem;
+    background: linear-gradient(135deg, #6b46c1 0%, #805ad5 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.feedback-form .btn:hover,
+.feedback-form .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(107, 70, 193, 0.3);
+}
+
+/* Feedback Success Message */
+.feedback-success {
+    text-align: center;
+    padding: 20px;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    border-radius: 8px;
+    margin-top: 1rem;
+    display: none;
+}
+
+.feedback-success h2 {
+    color: #155724;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.feedback-success p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .feedback-container {
+        padding: 1.5rem;
+    }
+
+    .feedback-title {
+        font-size: 1.75rem;
+    }
+
+    .feedback-form .form-input {
+        font-size: 0.875rem;
+    }
+
+    .feedback-form .btn {
+        font-size: 0.875rem;
+    }
+}

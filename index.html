@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-content">
+            <a href="#" class="nav-logo" id="homeLink">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16"/><path d="M2 21h20"/><path d="M12 7v.01"/><path d="M12 11v.01"/><path d="M12 15v.01"/><path d="M12 19v.01"/></svg>
+                HotelBooking
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#" class="nav-link" id="loginLink">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg>
+                    Login
+                </a>
+                <a href="#" class="nav-link" id="logoutLink" style="display: none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                    Logout
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Page -->
+    <div class="login-container" id="loginPage">
+        <h2 class="login-title">Login to Book Hotels</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-input" id="loginEmail" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-input" id="loginPassword" required>
+            </div>
+            <div class="error-message" id="loginError"></div>
+            <button type="submit" class="btn">Login</button>
+        </form>
+    </div>
+
+    <!-- Hotels Page -->
+    <div class="hotels-container" id="homePage" style="display: none;">
+        <button class="btn back-btn" id="backButton">Back to Hotels</button>
+        <div class="hotels-grid" id="hotelsGrid"></div>
+    </div>
+
+    <!-- Booking Page -->
+    <div class="booking-container" id="bookingPage" style="display: none;">
+        <div class="booking-header" id="bookingHeader"></div>
+        <form class="booking-form" id="bookingForm">
+            <div class="form-group">
+                <label class="form-label">Check-in Date</label>
+                <input type="date" class="form-input" id="checkinDate" name="checkin" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Check-out Date</label>
+                <input type="date" class="form-input" id="checkoutDate" name="checkout" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Number of Guests</label>
+                <input type="number" min="1" class="form-input" id="numGuests" name="guests" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Room Type</label>
+                <select class="form-input" id="roomType" name="roomType" required>
+                    <option value="standard">Standard Room</option>
+                    <option value="deluxe">Deluxe Room</option>
+                    <option value="suite">Suite</option>
+                </select>
+            </div>
+            <div class="error-message" id="bookingError"></div>
+            <button type="submit" class="btn" style="grid-column: 1 / -1">Confirm Booking</button>
+        </form>
+    </div>
+
+    <!-- Payment Page -->
+    <div class="payment-container" id="paymentPage" style="display: none;">
+        <h2 class="payment-title">Payment Details</h2>
+        <form id="paymentForm">
+            <div class="form-group">
+                <label class="form-label">Card Number</label>
+                <input type="text" class="form-input" id="cardNumber" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Expiry Date</label>
+                <input type="text" class="form-input" id="expiryDate" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">CVC</label>
+                <input type="text" class="form-input" id="cvc" required>
+            </div>
+            <div class="error-message" id="paymentError"></div>
+            <button type="submit" class="btn">Pay Now</button>
+        </form>
+    </div>
+
+    <!-- Feedback Page -->
+    <div class="feedback-container" id="feedbackPage" style="display: none;">
+        <h2 class="feedback-title">We Value Your Feedback!</h2>
+        <form id="feedbackForm">
+            <div class="form-group">
+                <label class="form-label">Rating</label>
+                <select class="form-input" id="feedbackRating" required>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Very Good</option>
+                    <option value="3">3 - Good</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="1">1 - Poor</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Comments</label>
+                <textarea class="form-input" id="feedbackComments" rows="4" placeholder="Tell us about your experience..."></textarea>
+            </div>
+            <div class="error-message" id="feedbackError"></div>
+            <button type="submit" class="btn">Submit Feedback</button>
+        </form>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner" style="display: none;">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
